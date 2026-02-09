@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1770622207600",
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "$2b$10$IPy6AM.hl6VwnbTJ3GHSl.5M.cbsiBB5N0wFiJDz7EYOQeArldmZO",
+    "name": "Test User",
+    "createdAt": "2026-02-09T07:30:07.600Z"
+  },
+  {
+    "id": "1770622311181",
+    "username": "tet@example.com",
+    "email": "ssharma16_be23@thapar.edu",
+    "password": "$2b$10$gZ8YjEYdKtiHur2OfkrZv.jWftd/x3O./vRSw88jeQyEAC8Gr1/HK",
+    "name": "sss",
+    "createdAt": "2026-02-09T07:31:51.181Z"
+  }
+]

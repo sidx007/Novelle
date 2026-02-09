@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "server": "node server/server.js",
     "server:dev": "nodemon server/server.js",
+    "server:simple": "node server/simpleServer.js",
     "seed:novelle2": "node server/scripts/seedNovelle2.js"
   },
   "dependencies": {
